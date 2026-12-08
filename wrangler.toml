@@ -6,5 +6,6 @@ account_id = "aad374375919d0610131fc69b1ddfd80"
 routes = [
   { pattern = "relaton.org/orgs/*", zone_name = "relaton.org" },
   { pattern = "relaton.org/units/*", zone_name = "relaton.org" },
+  { pattern = "relaton.org/persons/*", zone_name = "relaton.org" },
   { pattern = "relaton.org/manifest", zone_name = "relaton.org" },
 ]

@@ -11,6 +11,8 @@ Each recognized request pathname maps to one file under `organizations/` in the 
 | `relaton.org/orgs/<a>` | `organizations/<a>/main.jsonld` |
 | `relaton.org/orgs/<a>/<b>` | `organizations/<a>/<b>/main.jsonld` |
 | `relaton.org/units/<a>/<b>` | `organizations/<a>/<b>.jsonld` |
+| `relaton.org/persons/<b>/<k>` | `organizations/<b>/<k>.jsonld` |
+| `relaton.org/persons/<b>/<k>/…` | `organizations/<b>/<k>/….jsonld` |
 | `relaton.org/manifest` | `organizations/MANIFEST.jsonld` |
 | anything else | none; the Worker returns a 404 |
 

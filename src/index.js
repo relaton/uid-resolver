@@ -31,6 +31,17 @@ function resolvePath(pathname) {
         return `organizations/${segments[1]}/${segments[2]}.jsonld`;
       }
       return null;
+    case "persons":
+      if (segments.length === 3) {
+        return `organizations/${segments[1]}/${segments[2]}.jsonld`;
+      }
+      if (segments.length === 4) {
+        return `organizations/${segments[1]}/${segments[2]}/${segments[3]}.jsonld`;
+      }
+      if (segments.length >= 5) {
+        return `organizations/${segments.slice(1).join("/")}.jsonld`;
+      }
+      return null;
     case "manifest":
       if (segments.length === 1) {
         return "organizations/MANIFEST.jsonld";
