@@ -1,0 +1,9 @@
+name = "uid-resolver"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+routes = [
+  { pattern = "relaton.org/orgs/*", zone_name = "relaton.org" },
+  { pattern = "relaton.org/units/*", zone_name = "relaton.org" },
+  { pattern = "relaton.org/manifest", zone_name = "relaton.org" },
+]
