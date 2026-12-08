@@ -1,6 +1,7 @@
 name = "uid-resolver"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
+account_id = "aad374375919d0610131fc69b1ddfd80"
 
 routes = [
   { pattern = "relaton.org/orgs/*", zone_name = "relaton.org" },
